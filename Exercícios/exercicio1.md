@@ -1,0 +1,1 @@
+<blockquote>"Penso, logo existo." <b> René Descartes.</b><blockquote>
